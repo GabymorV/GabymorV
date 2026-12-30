@@ -1,5 +1,7 @@
 # Anny Gabriela Moreno Valderrama · Software Engineer
 
+[Leer en español](README.es.md)
+
 Software engineer from Bogotá, Colombia, with 4+ years in information security, data analytics and IT operations. I build secure full stack web applications and AI-powered automations, with a focus on clean architecture, DevSecOps practices and agile delivery.
 
 ## 💼 Experience
